@@ -1,0 +1,24 @@
+# env
+.env
+
+# virtual env
+.venv/
+venv/
+
+# playwright profile
+user_data/
+
+# screenshots
+artifacts/
+
+# database
+*.db
+*.sqlite
+*.sqlite3
+
+# python
+__pycache__/
+*.pyc
+
+# logs
+*.log
